@@ -1,0 +1,17 @@
+AGENDA PER TUTTI — v1.0
+
+Questa variante mantiene le sette giornate (lunedì–domenica), la disciplina «Altro» e il diario di bordo collaborativo, ma elimina l'interfaccia dedicata al coro.
+
+PUBBLICAZIONE
+1. Crea il repository GitHub pubblico «agenda-per-tutti».
+2. Carica nella radice tutti i file contenuti qui (index.html, sw.js, manifest.webmanifest e le quattro immagini).
+3. IMPORTANTISSIMO: copia dalla radice del tuo repository «agenda-personale» anche il file «firebase-public-config.json», che contiene la configurazione pubblica del progetto Firebase. Questo file NON è incluso nel pacchetto perché non ho potuto recuperarlo in modo attendibile.
+4. Attiva GitHub Pages (Settings -> Pages -> Deploy from a branch -> main / root).
+5. Apri https://bresciateo.github.io/agenda-per-tutti/ con un account Google di prova diverso da quello personale e verifica il salvataggio «Sincronizzata».
+
+ATTENZIONE
+- Le agende dei docenti sono separate per account Google. L'account dello stesso docente mostrerà i medesimi dati cloud anche da entrambe le versioni.
+- Gli eventuali dati di coro già presenti in Firebase non sono cancellati: questa versione semplicemente non li visualizza. Per il proprietario che mantiene il coro, utilizzare la versione originale.
+- La collaborazione richiede test con account multipli e verifica delle regole Firestore prima di distribuire l'app su larga scala.
+- Gli indirizzi GitHub Pages sono nello stesso dominio (bresciateo.github.io); le restrizioni della chiave API basate su referrer devono essere verificate in Google Cloud, anche se la regola esistente https://bresciateo.github.io/* dovrebbe coprire entrambi i percorsi.
+- Non inserire nomi, diagnosi o riferimenti anche indiretti che rendano identificabili gli alunni.
